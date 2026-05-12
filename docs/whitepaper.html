@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Proof of Data Whitepaper</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+<div class="container">
+
+  <h1>Proof of Data (PoD) — Whitepaper</h1>
+
+  <div class="card">
+    <h2>1. Introduction</h2>
+    <p>
+      Modern systems lack verifiable guarantees of data authenticity across transformations and time.
+      Proof of Data introduces a structured cryptographic integrity model.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>2. Data Model</h2>
+    <pre>
+H₀ = hash(raw_data)
+Hₙ = hash(Hₙ₋₁ + transformation)
+T(Hₙ) = timestamp + cryptographic seal
+    </pre>
+  </div>
+
+  <div class="card">
+    <h2>3. Proof Structure</h2>
+    <pre>
+Proof = {
+  origin_hash,
+  transformation_chain,
+  timestamp_chain,
+  verification_key
+}
+    </pre>
+  </div>
+
+  <div class="card">
+    <h2>4. Applications</h2>
+    <ul>
+      <li>AI dataset validation</li>
+      <li>Audit systems</li>
+      <li>Scientific reproducibility</li>
+      <li>Distributed ledger verification</li>
+    </ul>
+  </div>
+
+  <a class="button" href="index.html">← Back to Home</a>
+
+</div>
+</body>
+</html>
